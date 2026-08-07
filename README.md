@@ -1,6 +1,8 @@
-# Obsidian Metronome 🎵
+# Metronome Plus 🎵
 
 Use this plugin to add interactive metronomes to your notes. Use just the visual metronome or turn on a click or beep. Customize the tempo, meter, instrument, size, and more. Pair it with [obsidian-plugin-abcjs](https://github.com/TilBlechschmidt/obsidian-plugin-abcjs) to have your score and metronome living in harmony in a single note!
+
+> Metronome Plus is a fork of [Obsidian Metronome](https://github.com/curtgrimes/obsidian-metronome-plugin), originally created by [Curt Grimes](https://curtgrimes.com). See [Credits](#credits) below.
 
 This markdown in your Obsidian note:
 
@@ -24,10 +26,15 @@ I use [obsidian-plugin-abcjs](https://github.com/TilBlechschmidt/obsidian-plugin
 
 ## Install
 
-1. In Obsidian, go to Settings > Community Plugins and disable safe mode if it is enabled.
-1. Select **Browse** and search for the **Metronome** plugin.
-1. Install the plugin.
-1. Enable the plugin.
+Metronome Plus is not yet in the official Obsidian community plugin store. In the meantime, install it as a beta plugin using [BRAT](https://github.com/TfTHacker/obsidian42-brat) (Beta Reviewers Auto-update Tool):
+
+1. Install **BRAT** from Obsidian's Community Plugins browser and enable it.
+1. Open the command palette and run **BRAT: Add a beta plugin for testing** (or go to **Settings > BRAT** and click **Add Beta plugin**).
+1. Enter this repository's URL: `https://github.com/akabanov/obsidian-metronome-plugin`
+1. Select the latest release and click **Add Plugin**.
+1. Go to **Settings > Community Plugins** and enable **Metronome Plus**.
+
+BRAT will automatically keep the plugin updated as new beta releases are published.
 
 ## Default Settings
 
@@ -331,3 +338,7 @@ The metronome works great with Obsidian's community themes in light or dark mode
 #### Theme: [Cecilia May Primary](https://github.com/ceciliamay/obsidianmd-theme-primary) (light mode)
 
 ![](images/demo-theme-cecilia-may-primary-light.gif)
+
+## Credits
+
+Metronome Plus is maintained by [Alexander Kabanov](https://github.com/akabanov). It is a fork of [Obsidian Metronome](https://github.com/curtgrimes/obsidian-metronome-plugin), originally created by [Curt Grimes](https://curtgrimes.com), who did all the foundational design and implementation work this plugin builds on.

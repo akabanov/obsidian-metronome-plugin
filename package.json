@@ -1,14 +1,14 @@
 {
 	"name": "obsidian-metronome-plugin",
-	"version": "0.8.1",
-	"description": "Add interactive metronomes to your notes.",
+	"version": "0.1.0",
+	"description": "Add interactive metronomes to your notes. Originally created by Curt Grimes.",
 	"main": "main.js",
 	"scripts": {
 		"dev": "node esbuild.config.mjs",
 		"build": "node esbuild.config.mjs production"
 	},
 	"keywords": [],
-	"author": "Curt Grimes",
+	"author": "Alexander Kabanov",
 	"license": "MIT",
 	"devDependencies": {
 		"@hkh12/node-calc": "^4.2.1",
