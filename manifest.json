@@ -1,8 +1,8 @@
 {
 	"id": "metronome-plus",
 	"name": "Metronome Plus",
-	"version": "0.1.0",
-	"minAppVersion": "0.12.19",
+	"version": "0.2.0",
+	"minAppVersion": "1.0.0",
 	"description": "Add interactive metronomes to your notes. Originally created by Curt Grimes.",
 	"author": "Alexander Kabanov",
 	"authorUrl": "https://github.com/akabanov",
