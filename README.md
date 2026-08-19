@@ -1,30 +1,8 @@
 # Metronome Plus 🎵
 
-Use this plugin to add interactive metronomes to your notes. Use just the visual metronome or turn on a click or beep. Customize the tempo, meter, instrument, size, and more. Pair it with [obsidian-plugin-abcjs](https://github.com/TilBlechschmidt/obsidian-plugin-abcjs) to have your score and metronome living in harmony in a single note!
+> This Metronome Plus plugin is a fork of archived [Obsidian Metronome](https://github.com/curtgrimes/obsidian-metronome-plugin), originally created by [Curt Grimes](https://curtgrimes.com). See [Credits](#credits) below.
 
-> Metronome Plus is a fork of [Obsidian Metronome](https://github.com/curtgrimes/obsidian-metronome-plugin), originally created by [Curt Grimes](https://curtgrimes.com). See [Credits](#credits) below.
-
-This markdown in your Obsidian note:
-
-````markdown
-# My Metronome
-
-```metronome
-bpm: 120
-meter: 3/4
-size: medium
-```
-````
-
-Produces this interactive metronome:
-
-![Kiku](images/demo-1.gif)
-
-## Why?
-
-I use [obsidian-plugin-abcjs](https://github.com/TilBlechschmidt/obsidian-plugin-abcjs) for writing out music notation in Obsidian and sometimes during live performances I have a need to know what tempo to play a song. This plugin provides a visual metronome that I can have right alongside my music that serves as a great reminder of the correct tempo for a live performance. During practice, I can unmute it and practice alongside it as it clicks on the beat.
-
-## Install
+## Installation
 
 Metronome Plus is not yet in the official Obsidian community plugin store. In the meantime, install it as a beta plugin using [BRAT](https://github.com/TfTHacker/obsidian42-brat) (Beta Reviewers Auto-update Tool):
 
@@ -35,6 +13,47 @@ Metronome Plus is not yet in the official Obsidian community plugin store. In th
 1. Go to **Settings > Community Plugins** and enable **Metronome Plus**.
 
 BRAT will automatically keep the plugin updated as new beta releases are published.
+
+## Usage
+
+Use this plugin to add interactive metronomes to your notes. Use just the visual metronome or turn on a click or beep. Customize the tempo, meter, instrument, size, and more.
+
+Pair it with [obsidian-plugin-abcjs](https://github.com/TilBlechschmidt/obsidian-plugin-abcjs) to have your score and metronome living in harmony in a single note!
+
+There are two ways of setting the tempo and time.
+
+### Using note frontmatter
+
+````markdown
+---
+bpm: 120
+meter: 3/4
+---
+
+Then somewhere in the note (I prefer it closer to the top):
+
+```metronome
+```
+````
+
+This method is good if you already have tempo and meter in frontmatter for other plugins or for filtering.
+
+### Inline
+
+This markdown in your Obsidian note produces the same result:
+
+````markdown
+```metronome
+bpm: 120
+meter: 3/4
+```
+````
+
+# Original plugin documentation from Curt Grimes:
+
+## Why?
+
+I use [obsidian-plugin-abcjs](https://github.com/TilBlechschmidt/obsidian-plugin-abcjs) for writing out music notation in Obsidian and sometimes during live performances I have a need to know what tempo to play a song. This plugin provides a visual metronome that I can have right alongside my music that serves as a great reminder of the correct tempo for a live performance. During practice, I can unmute it and practice alongside it as it clicks on the beat.
 
 ## Default Settings
 
